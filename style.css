@@ -1,0 +1,299 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.sky img {
+    width: 100%;
+    height: 40vh;
+    position: relative;    
+}
+
+.house img {
+    margin-top: -380px;
+    position: relative;
+    width: 100%;
+}
+
+.Bird1 img {
+    position: relative;
+    margin-top: -900px;
+    margin-left: 900px;
+    width: 300px;
+    margin-bottom: 200px;
+}
+
+.Bird2 img {
+    position: relative;
+    margin-top: -900px;
+    margin-left: 200px;
+    width: 300px;
+    margin-bottom: 100px;
+}
+
+.Road1 img {
+    width: 100%;
+    height: 25vh;
+    margin-top: -110px;
+    position: relative;
+}
+
+.Road2 img {
+    width: 100%;
+    height: 27vh;
+    margin-top: 5px;
+}
+
+.Box { 
+    width: 100%;
+    height: 07vh;
+    background-color: rgb(49, 48, 48);
+    position: relative;
+}
+
+.Green{ 
+    width: 100%;
+    height: 3vh;
+    background-color: rgb(88, 247, 88);
+    position: absolute;
+    margin-top: -130px;
+}
+
+.Jet img {
+    position: relative;
+    margin-top: -650px;
+    margin-bottom: 100px;
+    width: 200px;
+    margin-left: 1700px;
+    animation: Jet 4.5s linear infinite;
+    
+}
+
+@keyframes Jet {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(-1800px);
+    }
+}
+
+.Aeroplane img {
+    width: 450px;
+    margin-top: -480px;
+    position: absolute;
+    margin-left: 1470px;
+    animation: Aeroplane 3s linear infinite;
+}
+
+@keyframes Aeroplane {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(-1800px);
+    }    
+}
+
+.Guy img {
+    width: 150px;
+    margin-top:-602px;
+    position: absolute;
+    left: 1800px;
+    animation: Guy 20s linear infinite;    
+}
+
+@keyframes Guy {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(-1800px);
+    }
+}
+
+.Lady img {
+    width: 150px;
+    margin-top: -600px;
+    position: absolute;
+    animation: Lady 20s linear infinite;    
+}
+
+@keyframes Lady {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+
+.Bike img {
+    width: 150px;
+    margin-top: -480px;
+    left: 1770px;
+    position: absolute;
+    animation: Bike 4s linear infinite;    
+}
+
+@keyframes Bike {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(-1800px);
+    }
+}
+
+.Car img {
+    width: 200px;
+    margin-top: -480px;
+    left: 1770px;
+    position: absolute;
+    animation: Car 7s linear infinite;    
+}
+
+@keyframes Car {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(-1800px);
+    }
+}
+
+.Streetlight1 img{
+    margin-top: -650px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    margin-left: 130px;
+}
+
+.Streetlight2 img{
+    margin-top: -650px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    margin-left: 1580px;
+    transform: rotateY(-180deg);
+}
+
+.Streetlight3 img{
+    margin-top: -440px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    margin-left: 1400px;
+    transform: rotateY(-180deg);
+}
+
+.Streetlight4 img{
+    margin-top: -440px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    margin-left: 630px;
+    transform: rotateY(-180deg);
+}
+
+.One-way1 img{
+    margin-top: -405px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    margin-left: 250px;
+}
+
+.One-way2 img{
+    margin-top: -405px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    margin-left: 1050px;
+}
+
+.truck1 img {
+    margin-top: -405px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    margin-left: 1700px;
+    animation: truck1 5s linear infinite;    
+}
+
+@keyframes truck1 {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(-1800px);
+    }
+}
+
+.Ash-car img {
+    margin-top: -250px;
+    position: absolute;
+    animation: Ash-car 3s linear infinite;    
+    width: 16%;
+}
+
+@keyframes Ash-car {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+
+.Biycle img {
+    margin-top: -320px;
+    position: absolute;
+    animation: Biycle 2.5s linear infinite;    
+    width: 10%;
+}
+
+@keyframes Biycle {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+
+.Tax img {
+    margin-top: -165px;
+    position: absolute;
+    width: 10%;
+    height: 20vh;
+    animation: Tax 2.5s linear infinite;
+}
+
+@keyframes Tax {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+
+.Truck img {
+    margin-top: -170px;
+    position: absolute;
+    width: 12%;
+    height: 22vh;
+    animation: Truck 4s linear infinite;
+}
+
+@keyframes Truck {
+    from {
+        transform: translateX(1px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
